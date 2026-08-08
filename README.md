@@ -38,12 +38,6 @@ msisdns := []string{
 }
 ```
 
-Set the GraphQL endpoint:
-
-```go
-const endpoint = "https://example.com/graphql"
-```
-
 Then run:
 
 ```bash

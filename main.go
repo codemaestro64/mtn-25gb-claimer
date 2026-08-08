@@ -145,7 +145,7 @@ func claim(client *http.Client, msisdn string) error {
 
 func main() {
 	msisdns := []string{
-		"080xxxxxxxx",
+		"07062024931",
 	}
 
 	client := &http.Client{
